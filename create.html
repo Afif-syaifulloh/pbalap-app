@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Buat Challenge - PBAlap</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>PBAlap</h1>
+
+  <div id="nav" class="nav">
+    <a href="dashboard.html">Dashboard</a>
+    <a href="create.html">Buat Challenge</a>
+    <a href="oncompetion.html">dalam kompetisi</a>
+    <a href="history.html">Riwayat Challenge</a>
+    <button id="logoutButton">Logout</button>
+  </div>
+
+  <div class="container">
+    <h2>Buat Challenge Baru</h2>
+    <form id="createForm">
+      <label for="nama_challenge">Nama Challenge:</label>
+      <input type="text" id="nama_challenge" placeholder="Misal: Lari Pagi Merdeka" required>
+
+      <label for="lokasi">Lokasi:</label>
+      <input type="text" id="lokasi" placeholder="Misal: Monas, Jakarta" required>
+
+      <label for="waktu">Waktu:</label>
+      <input type="datetime-local" id="waktu" required>
+
+      <label for="jarak">Jarak (dalam KM):</label>
+      <input type="number" id="jarak" placeholder="Misal: 5" required>
+
+      <label for="tipe">Tipe Lomba:</label>
+      <select id="tipe" required>
+        <option value="">-- Pilih Tipe --</option>
+        <option value="marathon">Marathon</option>
+        <option value="road race">Road Race</option>
+        <option value="trail run">Trail Run</option>
+        <option value="fun run">Fun Run</option>
+      </select>
+
+      <label for="max_partisipasi">Maksimal Partisipan:</label>
+      <input type="number" id="max_partisipasi" placeholder="Misal: 100" required>
+
+      <button type="submit">Buat Challenge</button>
+    </form>
+
+    <div id="createMessage" class="message"></div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
